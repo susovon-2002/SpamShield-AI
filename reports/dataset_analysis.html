@@ -1,0 +1,312 @@
+<!doctype html><meta charset='utf-8'><title>Dataset inventory</title><h1>Dataset inventory</h1><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>dataset_name</th>
+      <th>original_file_path</th>
+      <th>extracted_file_path</th>
+      <th>file_format</th>
+      <th>file_size_bytes</th>
+      <th>record_count</th>
+      <th>column_names</th>
+      <th>data_types</th>
+      <th>missing_values</th>
+      <th>duplicate_records</th>
+      <th>classification_labels</th>
+      <th>language_distribution</th>
+      <th>source_and_license</th>
+      <th>label_definition</th>
+      <th>data_status</th>
+      <th>inspection_error</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>nlp_cleaned_data</td>
+      <td>C:\Users\PC\Downloads\nlp_cleaned_data.csv</td>
+      <td>C:\Users\PC\Downloads\nlp_cleaned_data.csv</td>
+      <td>csv</td>
+      <td>178</td>
+      <td>NaN</td>
+      <td>[]</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Git LFS pointer; dataset payload is not present</td>
+      <td>Git LFS pointer file, not a usable dataset</td>
+    </tr>
+    <tr>
+      <td>nlp_cleaned_data_smish</td>
+      <td>C:\Users\PC\Downloads\nlp_cleaned_data_smish.csv</td>
+      <td>C:\Users\PC\Downloads\nlp_cleaned_data_smish.csv</td>
+      <td>csv</td>
+      <td>177</td>
+      <td>NaN</td>
+      <td>[]</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>Git LFS pointer; dataset payload is not present</td>
+      <td>Git LFS pointer file, not a usable dataset</td>
+    </tr>
+    <tr>
+      <td>phishing_campaigns</td>
+      <td>C:\Users\PC\Downloads\phishing_campaigns.csv</td>
+      <td>C:\Users\PC\Downloads\phishing_campaigns.csv</td>
+      <td>csv</td>
+      <td>6288608</td>
+      <td>35128.0</td>
+      <td>[campaignID, objectID, number of messages, start timestamp, stop timestamp, message, urls]</td>
+      <td>{'campaignID': 'int64', 'objectID': 'str', 'number of messages': 'int64', 'start timestamp': 'float64', 'stop timestamp': 'float64', 'message': 'str', 'urls': 'str'}</td>
+      <td>{'campaignID': 0, 'objectID': 0, 'number of messages': 0, 'start timestamp': 0, 'stop timestamp': 0, 'message': 0, 'urls': 0}</td>
+      <td>0.0</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>phishing_messages</td>
+      <td>C:\Users\PC\Downloads\phishing_messages.csv</td>
+      <td>C:\Users\PC\Downloads\phishing_messages.csv</td>
+      <td>csv</td>
+      <td>12762328</td>
+      <td>68029.0</td>
+      <td>[messageID, objectID, destination number, message, time, error in time]</td>
+      <td>{'messageID': 'str', 'objectID': 'int64', 'destination number': 'str', 'message': 'str', 'time': 'float64', 'error in time': 'float64'}</td>
+      <td>{'messageID': 0, 'objectID': 0, 'destination number': 0, 'message': 0, 'time': 0, 'error in time': 0}</td>
+      <td>0.0</td>
+      <td>{}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>sms_scam_detection_dataset_merged_with_lang</td>
+      <td>C:\Users\PC\Downloads\sms_scam_detection_dataset_merged_with_lang.csv</td>
+      <td>C:\Users\PC\Downloads\sms_scam_detection_dataset_merged_with_lang.csv</td>
+      <td>csv</td>
+      <td>14312763</td>
+      <td>138813.0</td>
+      <td>[label, text, URL, EMAIL, PHONE, lang, Unnamed: 6, Unnamed: 7, Unnamed: 8, Unnamed: 9, Unnamed: 10]</td>
+      <td>{'label': 'str', 'text': 'str', 'URL': 'str', 'EMAIL': 'str', 'PHONE': 'str', 'lang': 'str', 'Unnamed: 6': 'str', 'Unnamed: 7': 'float64', 'Unnamed: 8': 'str', 'Unnamed: 9': 'str', 'Unnamed: 10': 'str'}</td>
+      <td>{'label': 0, 'text': 1, 'URL': 132864, 'EMAIL': 132864, 'PHONE': 132864, 'lang': 117244, 'Unnamed: 6': 128322, 'Unnamed: 7': 24317, 'Unnamed: 8': 138770, 'Unnamed: 9': 138803, 'Unnamed: 10': 138808}</td>
+      <td>76.0</td>
+      <td>{'ham': 78321, 'spam': 60469, 'Spam': 23}</td>
+      <td>{'nan': 117244, 'en': 5850, 'hindi': 5129, 'french': 5108, 'german': 5108, 'english': 275, 'und': 13, 'hi': 8, 'ml': 8, 'nl': 7, 'no': 6, 'kn': 5, 'ro': 5, 'kha': 4, 'ta': 4, 'ru': 3, 'bn': 3, 'es': 3, 'te': 3, 'ar': 2, 'pt': 2, 'lb': 2, 'zh': 2, 'it': 1, 'af': 1, 'fil': 1, 'ms': 1, 'sv': 1, 'fr': 1, 'ku': 1, 'ht': 1, 'aa': 1, 'sw': 1, 'ny': 1, 'tr': 1, 'hr': 1, 'vi': 1, 'pl': 1, 'kri': 1, 'gu': 1, 'fy': 1, 'sm': 1}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>Dataset_10191</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\A Balanced Dataset for Spam and Smishing Detection\A Balanced Dataset for Spam and Smishing Detection\Dataset_10191.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\A Balanced Dataset for Spam and Smishing Detection\A Balanced Dataset for Spam and Smishing Detection\Dataset_10191.csv</td>
+      <td>csv</td>
+      <td>1370873</td>
+      <td>10191.0</td>
+      <td>[LABEL, TEXT, URL, EMAIL, PHONE]</td>
+      <td>{'LABEL': 'str', 'TEXT': 'str', 'URL': 'str', 'EMAIL': 'str', 'PHONE': 'str'}</td>
+      <td>{'LABEL': 0, 'TEXT': 0, 'URL': 0, 'EMAIL': 0, 'PHONE': 0}</td>
+      <td>2169.0</td>
+      <td>{'ham': 3397, 'smishing': 3397, 'spam': 3397}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>combined_enron</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\combined_enron.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\combined_enron.csv</td>
+      <td>csv</td>
+      <td>46651867</td>
+      <td>33702.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>3549.0</td>
+      <td>{'spam': 17157, 'ham': 16545}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron1</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron1.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron1.csv</td>
+      <td>csv</td>
+      <td>4714631</td>
+      <td>5172.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>278.0</td>
+      <td>{'ham': 3672, 'spam': 1500}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron2</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron2.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron2.csv</td>
+      <td>csv</td>
+      <td>8093470</td>
+      <td>5857.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>200.0</td>
+      <td>{'ham': 4361, 'spam': 1496}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron3</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron3.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron3.csv</td>
+      <td>csv</td>
+      <td>13050691</td>
+      <td>5512.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>239.0</td>
+      <td>{'ham': 4012, 'spam': 1500}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron4</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron4.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron4.csv</td>
+      <td>csv</td>
+      <td>6170080</td>
+      <td>6000.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>151.0</td>
+      <td>{'spam': 4500, 'ham': 1500}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron5</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron5.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron5.csv</td>
+      <td>csv</td>
+      <td>6510269</td>
+      <td>5175.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>101.0</td>
+      <td>{'spam': 3675, 'ham': 1500}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>enron6</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron6.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (1)\dataset\enron6.csv</td>
+      <td>csv</td>
+      <td>8127073</td>
+      <td>6000.0</td>
+      <td>[label, label_num, text]</td>
+      <td>{'label': 'str', 'label_num': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'label_num': 0, 'text': 0}</td>
+      <td>22.0</td>
+      <td>{'spam': 4500, 'ham': 1500}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>df</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (2)\df.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive (2)\df.csv</td>
+      <td>csv</td>
+      <td>630619610</td>
+      <td>365448.0</td>
+      <td>[label, text]</td>
+      <td>{'label': 'int64', 'text': 'str'}</td>
+      <td>{'label': 0, 'text': 2}</td>
+      <td>84490.0</td>
+      <td>{'0': 168455, '2': 154148, '1': 42845}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>spam</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive\spam.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\archive\spam.csv</td>
+      <td>csv</td>
+      <td>503663</td>
+      <td>5572.0</td>
+      <td>[v1, v2, Unnamed: 2, Unnamed: 3, Unnamed: 4]</td>
+      <td>{'v1': 'str', 'v2': 'str', 'Unnamed: 2': 'str', 'Unnamed: 3': 'str', 'Unnamed: 4': 'str'}</td>
+      <td>{'v1': 0, 'v2': 0, 'Unnamed: 2': 5522, 'Unnamed: 3': 5560, 'Unnamed: 4': 5566}</td>
+      <td>403.0</td>
+      <td>{'ham': 4825, 'spam': 747}</td>
+      <td>{}</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+    <tr>
+      <td>PhiUSIIL_Phishing_URL_Dataset</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\phiusiil+phishing+url+dataset\PhiUSIIL_Phishing_URL_Dataset.csv</td>
+      <td>C:\Users\PC\OneDrive\Desktop\spam\datasets\extracted\phiusiil+phishing+url+dataset\PhiUSIIL_Phishing_URL_Dataset.csv</td>
+      <td>csv</td>
+      <td>56854345</td>
+      <td>235795.0</td>
+      <td>[FILENAME, URL, URLLength, Domain, DomainLength, IsDomainIP, TLD, URLSimilarityIndex, CharContinuationRate, TLDLegitimateProb, URLCharProb, TLDLength, NoOfSubDomain, HasObfuscation, NoOfObfuscatedChar, ObfuscationRatio, NoOfLettersInURL, LetterRatioInURL, NoOfDegitsInURL, DegitRatioInURL, NoOfEqualsInURL, NoOfQMarkInURL, NoOfAmpersandInURL, NoOfOtherSpecialCharsInURL, SpacialCharRatioInURL, IsHTTPS, LineOfCode, LargestLineLength, HasTitle, Title, DomainTitleMatchScore, URLTitleMatchScore, HasFavicon, Robots, IsResponsive, NoOfURLRedirect, NoOfSelfRedirect, HasDescription, NoOfPopup, NoOfiFrame, HasExternalFormSubmit, HasSocialNet, HasSubmitButton, HasHiddenFields, HasPasswordField, Bank, Pay, Crypto, HasCopyrightInfo, NoOfImage, NoOfCSS, NoOfJS, NoOfSelfRef, NoOfEmptyRef, NoOfExternalRef, label]</td>
+      <td>{'FILENAME': 'str', 'URL': 'str', 'URLLength': 'int64', 'Domain': 'str', 'DomainLength': 'int64', 'IsDomainIP': 'int64', 'TLD': 'str', 'URLSimilarityIndex': 'float64', 'CharContinuationRate': 'float64', 'TLDLegitimateProb': 'float64', 'URLCharProb': 'float64', 'TLDLength': 'int64', 'NoOfSubDomain': 'int64', 'HasObfuscation': 'int64', 'NoOfObfuscatedChar': 'int64', 'ObfuscationRatio': 'float64', 'NoOfLettersInURL': 'int64', 'LetterRatioInURL': 'float64', 'NoOfDegitsInURL': 'int64', 'DegitRatioInURL': 'float64', 'NoOfEqualsInURL': 'int64', 'NoOfQMarkInURL': 'int64', 'NoOfAmpersandInURL': 'int64', 'NoOfOtherSpecialCharsInURL': 'int64', 'SpacialCharRatioInURL': 'float64', 'IsHTTPS': 'int64', 'LineOfCode': 'int64', 'LargestLineLength': 'int64', 'HasTitle': 'int64', 'Title': 'str', 'DomainTitleMatchScore': 'float64', 'URLTitleMatchScore': 'float64', 'HasFavicon': 'int64', 'Robots': 'int64', 'IsResponsive': 'int64', 'NoOfURLRedirect': 'int64', 'NoOfSelfRedirect': 'int64', 'HasDescription': 'int64', 'NoOfPopup': 'int64', 'NoOfiFrame': 'int64', 'HasExternalFormSubmit': 'int64', 'HasSocialNet': 'int64', 'HasSubmitButton': 'int64', 'HasHiddenFields': 'int64', 'HasPasswordField': 'int64', 'Bank': 'int64', 'Pay': 'int64', 'Crypto': 'int64', 'HasCopyrightInfo': 'int64', 'NoOfImage': 'int64', 'NoOfCSS': 'int64', 'NoOfJS': 'int64', 'NoOfSelfRef': 'int64', 'NoOfEmptyRef': 'int64', 'NoOfExternalRef': 'int64', 'label': 'int64'}</td>
+      <td>{'FILENAME': 0, 'URL': 0, 'URLLength': 0, 'Domain': 0, 'DomainLength': 0, 'IsDomainIP': 0, 'TLD': 0, 'URLSimilarityIndex': 0, 'CharContinuationRate': 0, 'TLDLegitimateProb': 0, 'URLCharProb': 0, 'TLDLength': 0, 'NoOfSubDomain': 0, 'HasObfuscation': 0, 'NoOfObfuscatedChar': 0, 'ObfuscationRatio': 0, 'NoOfLettersInURL': 0, 'LetterRatioInURL': 0, 'NoOfDegitsInURL': 0, 'DegitRatioInURL': 0, 'NoOfEqualsInURL': 0, 'NoOfQMarkInURL': 0, 'NoOfAmpersandInURL': 0, 'NoOfOtherSpecialCharsInURL': 0, 'SpacialCharRatioInURL': 0, 'IsHTTPS': 0, 'LineOfCode': 0, 'LargestLineLength': 0, 'HasTitle': 0, 'Title': 0, 'DomainTitleMatchScore': 0, 'URLTitleMatchScore': 0, 'HasFavicon': 0, 'Robots': 0, 'IsResponsive': 0, 'NoOfURLRedirect': 0, 'NoOfSelfRedirect': 0, 'HasDescription': 0, 'NoOfPopup': 0, 'NoOfiFrame': 0, 'HasExternalFormSubmit': 0, 'HasSocialNet': 0, 'HasSubmitButton': 0, 'HasHiddenFields': 0, 'HasPasswordField': 0, 'Bank': 0, 'Pay': 0, 'Crypto': 0, 'HasCopyrightInfo': 0, 'NoOfImage': 0, 'NoOfCSS': 0, 'NoOfJS': 0, 'NoOfSelfRef': 0, 'NoOfEmptyRef': 0, 'NoOfExternalRef': 0, 'label': 0}</td>
+      <td>0.0</td>
+      <td>{'1': 134850, '0': 100945}</td>
+      <td>{}</td>
+      <td>UCI Machine Learning Repository dataset 967; CC BY 4.0; https://archive.ics.uci.edu/dataset/967/phiusil-phishing-url-dataset</td>
+      <td>Label 1 = legitimate URL; label 0 = phishing URL (UCI documentation)</td>
+      <td>NaN</td>
+      <td>NaN</td>
+    </tr>
+  </tbody>
+</table><h2>Extraction errors</h2><pre>[]</pre>

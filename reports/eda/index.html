@@ -1,0 +1,147 @@
+<!doctype html><meta charset='utf-8'><title>SpamShield EDA</title><h1>Exploratory data analysis</h1>
+<h2>Sms</h2><pre>{
+  "records": 141607,
+  "columns": [
+    "text",
+    "label",
+    "language",
+    "sender",
+    "source_dataset",
+    "contains_url",
+    "contains_phone",
+    "contains_email",
+    "is_synthetic",
+    "group_id",
+    "_original_label",
+    "_conflicting_label",
+    "message_id"
+  ],
+  "label_distribution": {
+    "legitimate": 77990,
+    "spam": 61659,
+    "phishing": 1958
+  },
+  "length_chars": {
+    "median": 75.0,
+    "mean": 79.4838531993475,
+    "p95": 143.0,
+    "max": 5426
+  },
+  "language_distribution": {
+    "und": 120239,
+    "en": 5733,
+    "hindi": 5129,
+    "french": 5103,
+    "german": 5099,
+    "english": 219,
+    "hi": 8,
+    "ml": 8,
+    "nl": 7,
+    "no": 6,
+    "kn": 5,
+    "ro": 5,
+    "kha": 4,
+    "ta": 4,
+    "ru": 3,
+    "bn": 3,
+    "es": 3,
+    "te": 3,
+    "ar": 2,
+    "pt": 2,
+    "zh": 2,
+    "it": 1,
+    "af": 1,
+    "fil": 1,
+    "ms": 1,
+    "sv": 1,
+    "fr": 1,
+    "lb": 1,
+    "ku": 1,
+    "ht": 1,
+    "aa": 1,
+    "sw": 1,
+    "ny": 1,
+    "tr": 1,
+    "hr": 1,
+    "vi": 1,
+    "pl": 1,
+    "kri": 1,
+    "gu": 1,
+    "fy": 1,
+    "sm": 1
+  },
+  "source_distribution": {
+    "sms_scam_detection_dataset_merged_with_lang.csv": 138303,
+    "Dataset_10191.csv": 3302,
+    "spam.csv": 2
+  }
+}</pre>
+<h2>Email</h2><pre>{
+  "records": 30101,
+  "columns": [
+    "subject",
+    "body",
+    "label",
+    "language",
+    "sender",
+    "source_dataset",
+    "contains_url",
+    "contains_phone",
+    "contains_email",
+    "is_synthetic",
+    "group_id",
+    "_original_label",
+    "url_count",
+    "attachment_count",
+    "_conflicting_label",
+    "email_id"
+  ],
+  "label_distribution": {
+    "legitimate": 15561,
+    "spam": 14540
+  },
+  "length_chars": {
+    "median": 638.0,
+    "mean": 1347.753596226039,
+    "p95": 4183.0,
+    "max": 211749
+  },
+  "language_distribution": {
+    "und": 30101
+  },
+  "source_distribution": {
+    "combined_enron.csv": 30095,
+    "enron1.csv": 6
+  }
+}</pre>
+<h2>Url</h2><pre>{
+  "records": 235316,
+  "columns": [
+    "url",
+    "label",
+    "source_dataset",
+    "_original_label",
+    "group_id",
+    "_conflicting_label",
+    "url_id"
+  ],
+  "label_distribution": {
+    "legitimate": 134850,
+    "phishing": 100466
+  },
+  "length_chars": {
+    "median": 28.0,
+    "mean": 35.23486290774958,
+    "p95": 73.0,
+    "max": 6097
+  },
+  "source_distribution": {
+    "PhiUSIIL_Phishing_URL_Dataset.csv": 235316
+  }
+}</pre>
+<figure><img style='max-width:100%' src='sms_class_distribution.png'><figcaption>sms_class_distribution.png</figcaption></figure>
+<figure><img style='max-width:100%' src='sms_length_distribution.png'><figcaption>sms_length_distribution.png</figcaption></figure>
+<figure><img style='max-width:100%' src='email_class_distribution.png'><figcaption>email_class_distribution.png</figcaption></figure>
+<figure><img style='max-width:100%' src='email_length_distribution.png'><figcaption>email_length_distribution.png</figcaption></figure>
+<figure><img style='max-width:100%' src='url_class_distribution.png'><figcaption>url_class_distribution.png</figcaption></figure>
+<figure><img style='max-width:100%' src='url_length_distribution.png'><figcaption>url_length_distribution.png</figcaption></figure>

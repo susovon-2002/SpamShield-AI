@@ -1,0 +1,30 @@
+# Local source corpora and generated data (may contain personal or licensed content)
+/datasets/**
+!/datasets/.gitkeep
+
+# Local build outputs and packaged binaries
+/build/
+/dist/
+/mobile_app/.gradle/
+/mobile_app/**/build/
+/.venv/
+/venv/
+
+# Python caches and local test state
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+
+# Local databases, secrets, credentials, and environment files
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+
+# IDE and operating-system files
+.idea/
+.vscode/
+*.iml
+Thumbs.db
+Desktop.ini

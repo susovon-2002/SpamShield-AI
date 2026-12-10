@@ -1,0 +1,111 @@
+{
+  "model_version": "0.1.0",
+  "dataset": "url",
+  "selected_model": "LinearSVC",
+  "selection_metric": "validation macro_f1",
+  "validation": {
+    "accuracy": 0.9967992295490596,
+    "precision_macro": 0.9972025247493592,
+    "recall_macro": 0.996263545208892,
+    "macro_f1": 0.9967232179623449,
+    "weighted_f1": 0.9967977169509978,
+    "balanced_accuracy": 0.996263545208892,
+    "mcc": 0.993465626217493,
+    "labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "confusion_matrix": [
+      [
+        20284,
+        3
+      ],
+      [
+        110,
+        14907
+      ]
+    ],
+    "false_positive_rate": 0.00014787795139744664,
+    "false_negative_rate": 0.007325031630818405,
+    "binary_confusion_matrix": [
+      [
+        20284,
+        3
+      ],
+      [
+        110,
+        14907
+      ]
+    ],
+    "roc_auc": 0.998993365758074,
+    "pr_auc": 0.9991722613590198
+  },
+  "test": {
+    "accuracy": 0.9972236387330727,
+    "precision_macro": 0.9975225952731656,
+    "recall_macro": 0.996815378853732,
+    "macro_f1": 0.9971629650314193,
+    "weighted_f1": 0.9972226514043361,
+    "balanced_accuracy": 0.996815378853732,
+    "mcc": 0.9943377226253255,
+    "labels": [
+      "legitimate",
+      "phishing"
+    ],
+    "confusion_matrix": [
+      [
+        20181,
+        7
+      ],
+      [
+        91,
+        15019
+      ]
+    ],
+    "false_positive_rate": 0.00034674063800277393,
+    "false_negative_rate": 0.006022501654533422,
+    "binary_confusion_matrix": [
+      [
+        20181,
+        7
+      ],
+      [
+        91,
+        15019
+      ]
+    ],
+    "roc_auc": 0.998885506024967,
+    "pr_auc": 0.9991200633305147,
+    "validated_quarantine_threshold": 0.11105360785759777,
+    "quarantine_candidate_count": 15137,
+    "quarantine_false_positive_rate": 0.004309490786605905,
+    "quarantine_harmful_recall": 0.9960291197882197,
+    "quarantine_precision": 0.9942524938891458,
+    "mean_inference_ms_per_message": 1.8316699999559205
+  },
+  "trained_at_utc": "2026-12-08T23:29:58Z",
+  "training_records": 50000,
+  "validation_records": 35304,
+  "test_records": 35298,
+  "observed_labels": [
+    "legitimate",
+    "phishing"
+  ],
+  "artifact": "models\\desktop\\url_text.joblib",
+  "artifact_bytes": 1346812,
+  "mobile_artifact": null,
+  "mobile_artifact_bytes": null,
+  "provenance": [
+    "PhiUSIIL_Phishing_URL_Dataset.csv"
+  ],
+  "quarantine_threshold": 0.11105360785759777,
+  "quarantine_threshold_calibrated": true,
+  "threshold_validation": {
+    "calibrated": true,
+    "threshold": 0.11105360785759777,
+    "false_positive_rate": 0.004879972396115739,
+    "harmful_recall": 0.9949390690550709,
+    "fpr_constraint": 0.005
+  },
+  "measured_end_to_end_inference_ms_per_message": 1.8316699999559205
+}

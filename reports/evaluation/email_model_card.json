@@ -1,0 +1,111 @@
+{
+  "model_version": "0.1.0",
+  "dataset": "email",
+  "selected_model": "LinearSVC",
+  "selection_metric": "validation macro_f1",
+  "validation": {
+    "accuracy": 0.9900654775344322,
+    "precision_macro": 0.9900555083129918,
+    "recall_macro": 0.9900776947630572,
+    "macro_f1": 0.9900647841574919,
+    "weighted_f1": 0.990065589973936,
+    "balanced_accuracy": 0.9900776947630572,
+    "mcc": 0.9801332028249411,
+    "labels": [
+      "legitimate",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        2211,
+        25
+      ],
+      [
+        19,
+        2174
+      ]
+    ],
+    "false_positive_rate": 0.011180679785330949,
+    "false_negative_rate": 0.008663930688554491,
+    "binary_confusion_matrix": [
+      [
+        2211,
+        25
+      ],
+      [
+        19,
+        2174
+      ]
+    ],
+    "roc_auc": 0.9991612195903863,
+    "pr_auc": 0.9989873135896735
+  },
+  "test": {
+    "accuracy": 0.9922044174967518,
+    "precision_macro": 0.9920236456240925,
+    "recall_macro": 0.992355534911173,
+    "macro_f1": 0.9921803873005517,
+    "weighted_f1": 0.9922057316481065,
+    "balanced_accuracy": 0.992355534911173,
+    "mcc": 0.9843791245860418,
+    "labels": [
+      "legitimate",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        2419,
+        25
+      ],
+      [
+        11,
+        2163
+      ]
+    ],
+    "false_positive_rate": 0.010229132569558102,
+    "false_negative_rate": 0.005059797608095676,
+    "binary_confusion_matrix": [
+      [
+        2419,
+        25
+      ],
+      [
+        11,
+        2163
+      ]
+    ],
+    "roc_auc": 0.9996631067654185,
+    "pr_auc": 0.9996249873748018,
+    "mean_inference_ms_per_message": 6.181463000029908,
+    "validated_quarantine_threshold": 0.8168542408384617,
+    "quarantine_candidate_count": 2149,
+    "quarantine_false_positive_rate": 0.004091653027823241,
+    "quarantine_harmful_recall": 0.983900643974241,
+    "quarantine_precision": 0.9953466728711028
+  },
+  "trained_at_utc": "2026-12-08T23:25:19Z",
+  "training_records": 21054,
+  "validation_records": 4429,
+  "test_records": 4618,
+  "observed_labels": [
+    "legitimate",
+    "spam"
+  ],
+  "artifact": "models\\desktop\\email_text.joblib",
+  "artifact_bytes": 3154813,
+  "mobile_artifact": null,
+  "provenance": [
+    "combined_enron.csv",
+    "enron1.csv"
+  ],
+  "quarantine_threshold": 0.8168542408384617,
+  "quarantine_threshold_calibrated": true,
+  "threshold_validation": {
+    "calibrated": true,
+    "threshold": 0.8168542408384617,
+    "false_positive_rate": 0.004919499105545617,
+    "harmful_recall": 0.9753761969904241,
+    "fpr_constraint": 0.005
+  },
+  "measured_end_to_end_inference_ms_per_message": 6.181463000029908
+}

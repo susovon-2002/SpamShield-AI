@@ -1,0 +1,127 @@
+{
+  "model_version": "0.1.0",
+  "dataset": "sms",
+  "selected_model": "LinearSVC",
+  "selection_metric": "validation macro_f1",
+  "validation": {
+    "accuracy": 0.8167225343468203,
+    "precision_macro": 0.8503593427036159,
+    "recall_macro": 0.8477577606340149,
+    "macro_f1": 0.8485456788037952,
+    "weighted_f1": 0.8158793930167358,
+    "balanced_accuracy": 0.8477577606340149,
+    "mcc": 0.6368099999273147,
+    "labels": [
+      "legitimate",
+      "phishing",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        10053,
+        0,
+        1608
+      ],
+      [
+        2,
+        259,
+        19
+      ],
+      [
+        2231,
+        22,
+        6987
+      ]
+    ],
+    "false_positive_rate": 0.13789554926678674,
+    "false_negative_rate": 0.23455882352941176,
+    "binary_confusion_matrix": [
+      [
+        10053,
+        1608
+      ],
+      [
+        2233,
+        7287
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.8121515638287821,
+    "precision_macro": 0.8381357587347775,
+    "recall_macro": 0.8370328743581602,
+    "macro_f1": 0.8372075283386021,
+    "weighted_f1": 0.8114046289689159,
+    "balanced_accuracy": 0.8370328743581602,
+    "mcc": 0.6278541326755936,
+    "labels": [
+      "legitimate",
+      "phishing",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        9994,
+        0,
+        1693
+      ],
+      [
+        4,
+        265,
+        25
+      ],
+      [
+        2223,
+        31,
+        6931
+      ]
+    ],
+    "false_positive_rate": 0.14486181227004363,
+    "false_negative_rate": 0.2349403945563878,
+    "binary_confusion_matrix": [
+      [
+        9994,
+        1693
+      ],
+      [
+        2227,
+        7252
+      ]
+    ],
+    "validated_quarantine_threshold": 0.9013546878459547,
+    "quarantine_candidate_count": 2808,
+    "quarantine_false_positive_rate": 0.006502951997946436,
+    "quarantine_harmful_recall": 0.28821605654604915,
+    "quarantine_precision": 0.9729344729344729,
+    "mean_inference_ms_per_message": 2.2659244999522343
+  },
+  "trained_at_utc": "2026-12-09T00:08:16Z",
+  "training_records": 50000,
+  "validation_records": 21181,
+  "test_records": 21166,
+  "observed_labels": [
+    "legitimate",
+    "phishing",
+    "spam"
+  ],
+  "artifact": "models\\desktop\\sms_text.joblib",
+  "artifact_bytes": 6402467,
+  "mobile_artifact": "mobile_app\\app\\src\\main\\assets\\sms_model.json.gz",
+  "mobile_artifact_bytes": 3640785,
+  "mobile_prediction_agreement_on_200_test_samples": 1.0,
+  "provenance": [
+    "Dataset_10191.csv",
+    "sms_scam_detection_dataset_merged_with_lang.csv",
+    "spam.csv"
+  ],
+  "quarantine_threshold": 0.9013546878459547,
+  "quarantine_threshold_calibrated": true,
+  "threshold_validation": {
+    "calibrated": true,
+    "threshold": 0.9013546878459547,
+    "false_positive_rate": 0.0049738444387273815,
+    "harmful_recall": 0.2880252100840336,
+    "fpr_constraint": 0.005
+  },
+  "measured_end_to_end_inference_ms_per_message": 2.2659244999522343
+}

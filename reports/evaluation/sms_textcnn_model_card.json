@@ -1,0 +1,110 @@
+{
+  "model_version": "0.1.0",
+  "dataset": "sms",
+  "architecture": "TextCNN (embedding + Conv1D kernels 3/4/5)",
+  "device": "cpu",
+  "epochs_completed": 3,
+  "best_validation_macro_f1": 0.7932208726095364,
+  "validation": {
+    "accuracy": 0.7624285916623389,
+    "precision_macro": 0.7765144420578333,
+    "recall_macro": 0.8160739297863043,
+    "macro_f1": 0.7932208726095364,
+    "weighted_f1": 0.7603169510170825,
+    "balanced_accuracy": 0.8160739297863043,
+    "mcc": 0.5292586337188198,
+    "labels": [
+      "legitimate",
+      "phishing",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        9669,
+        5,
+        1987
+      ],
+      [
+        2,
+        265,
+        13
+      ],
+      [
+        2967,
+        58,
+        6215
+      ]
+    ]
+  },
+  "test": {
+    "accuracy": 0.7612680714353208,
+    "precision_macro": 0.7702040534077453,
+    "recall_macro": 0.8071661882417298,
+    "macro_f1": 0.785987341018116,
+    "weighted_f1": 0.759294255314802,
+    "balanced_accuracy": 0.8071661882417298,
+    "mcc": 0.5269890173923684,
+    "labels": [
+      "legitimate",
+      "phishing",
+      "spam"
+    ],
+    "confusion_matrix": [
+      [
+        9655,
+        4,
+        2028
+      ],
+      [
+        2,
+        271,
+        21
+      ],
+      [
+        2931,
+        67,
+        6187
+      ]
+    ],
+    "mean_inference_ms_per_message": 0.6127374999778112,
+    "end_to_end_inference_ms_per_message": 0.44164699997054413
+  },
+  "training_records": 50000,
+  "validation_records": 21181,
+  "test_records": 21166,
+  "observed_labels": [
+    "legitimate",
+    "phishing",
+    "spam"
+  ],
+  "vocabulary_size": 40000,
+  "max_sequence_length": 160,
+  "training_seconds": 116.4862976000004,
+  "artifact": "models\\desktop\\sms_textcnn_state.pt",
+  "artifact_bytes": 10443807,
+  "vocabulary_artifact": "models\\metadata\\sms_textcnn_vocab.json",
+  "checkpoint_format": "PyTorch state_dict; load with weights_only=True",
+  "deployed": false,
+  "training_curve": [
+    {
+      "epoch": 1,
+      "train_loss": 0.6926253299627986,
+      "validation_macro_f1": 0.7379697515019338
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5362463935601468,
+      "validation_macro_f1": 0.7711533608932529
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4813139348918078,
+      "validation_macro_f1": 0.7932208726095364
+    }
+  ],
+  "provenance": [
+    "Dataset_10191.csv",
+    "sms_scam_detection_dataset_merged_with_lang.csv",
+    "spam.csv"
+  ]
+}

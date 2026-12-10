@@ -1,0 +1,39 @@
+{
+  "sms": {
+    "records": 141607,
+    "labeled_records": 141607,
+    "label_distribution": {
+      "legitimate": 77990,
+      "spam": 61659,
+      "phishing": 1958
+    },
+    "sources": {
+      "sms_scam_detection_dataset_merged_with_lang.csv": 138303,
+      "Dataset_10191.csv": 3302,
+      "spam.csv": 2
+    }
+  },
+  "email": {
+    "records": 30101,
+    "labeled_records": 30101,
+    "label_distribution": {
+      "legitimate": 15561,
+      "spam": 14540
+    },
+    "sources": {
+      "combined_enron.csv": 30095,
+      "enron1.csv": 6
+    }
+  },
+  "url": {
+    "records": 235316,
+    "labeled_records": 235316,
+    "label_distribution": {
+      "legitimate": 134850,
+      "phishing": 100466
+    },
+    "sources": {
+      "PhiUSIIL_Phishing_URL_Dataset.csv": 235316
+    }
+  }
+}

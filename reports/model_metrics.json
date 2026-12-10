@@ -1,0 +1,884 @@
+[
+  {
+    "dataset": "email",
+    "model": "MultinomialNB",
+    "status": "trained",
+    "train_count": 21054,
+    "validation_count": 4429,
+    "test_count": 4618,
+    "fit_seconds": 0.9864438000004156,
+    "validation": {
+      "accuracy": 0.9844208624971776,
+      "precision_macro": 0.9844428597821269,
+      "recall_macro": 0.9844829702900838,
+      "macro_f1": 0.9844207068316455,
+      "weighted_f1": 0.9844211849472086,
+      "balanced_accuracy": 0.9844829702900838,
+      "mcc": 0.9689258292419858,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2187,
+          49
+        ],
+        [
+          20,
+          2173
+        ]
+      ],
+      "false_positive_rate": 0.02191413237924866,
+      "false_negative_rate": 0.009119927040583675,
+      "binary_confusion_matrix": [
+        [
+          2187,
+          49
+        ],
+        [
+          20,
+          2173
+        ]
+      ],
+      "roc_auc": 0.9980527365083405,
+      "pr_auc": 0.997527108831486
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "email",
+    "model": "ComplementNB",
+    "status": "trained",
+    "train_count": 21054,
+    "validation_count": 4429,
+    "test_count": 4618,
+    "fit_seconds": 0.9919392999945558,
+    "validation": {
+      "accuracy": 0.9844208624971776,
+      "precision_macro": 0.9844506027830797,
+      "recall_macro": 0.9844873548703919,
+      "macro_f1": 0.9844207481309675,
+      "weighted_f1": 0.9844211579432209,
+      "balanced_accuracy": 0.9844873548703919,
+      "mcc": 0.9689379569564629,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2186,
+          50
+        ],
+        [
+          19,
+          2174
+        ]
+      ],
+      "false_positive_rate": 0.022361359570661897,
+      "false_negative_rate": 0.008663930688554491,
+      "binary_confusion_matrix": [
+        [
+          2186,
+          50
+        ],
+        [
+          19,
+          2174
+        ]
+      ],
+      "roc_auc": 0.9980527365083405,
+      "pr_auc": 0.9975271229285309
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "email",
+    "model": "LogisticRegression",
+    "status": "trained",
+    "train_count": 21054,
+    "validation_count": 4429,
+    "test_count": 4618,
+    "fit_seconds": 14.966284200003429,
+    "validation": {
+      "accuracy": 0.9875818469180402,
+      "precision_macro": 0.9875853587514539,
+      "recall_macro": 0.9876310989512084,
+      "macro_f1": 0.9875815936884245,
+      "weighted_f1": 0.9875821381320984,
+      "balanced_accuracy": 0.9876310989512084,
+      "mcc": 0.9752164566299948,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2197,
+          39
+        ],
+        [
+          16,
+          2177
+        ]
+      ],
+      "false_positive_rate": 0.01744186046511628,
+      "false_negative_rate": 0.00729594163246694,
+      "binary_confusion_matrix": [
+        [
+          2197,
+          39
+        ],
+        [
+          16,
+          2177
+        ]
+      ],
+      "roc_auc": 0.9989107886779125,
+      "pr_auc": 0.9986580355108916
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "email",
+    "model": "LinearSVC",
+    "status": "trained",
+    "train_count": 21054,
+    "validation_count": 4429,
+    "test_count": 4618,
+    "fit_seconds": 8.996711499996309,
+    "validation": {
+      "accuracy": 0.9900654775344322,
+      "precision_macro": 0.9900555083129918,
+      "recall_macro": 0.9900776947630572,
+      "macro_f1": 0.9900647841574919,
+      "weighted_f1": 0.990065589973936,
+      "balanced_accuracy": 0.9900776947630572,
+      "mcc": 0.9801332028249411,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2211,
+          25
+        ],
+        [
+          19,
+          2174
+        ]
+      ],
+      "false_positive_rate": 0.011180679785330949,
+      "false_negative_rate": 0.008663930688554491,
+      "binary_confusion_matrix": [
+        [
+          2211,
+          25
+        ],
+        [
+          19,
+          2174
+        ]
+      ],
+      "roc_auc": 0.9991612195903863,
+      "pr_auc": 0.9989873135896735
+    },
+    "test": {
+      "accuracy": 0.9922044174967518,
+      "precision_macro": 0.9920236456240925,
+      "recall_macro": 0.992355534911173,
+      "macro_f1": 0.9921803873005517,
+      "weighted_f1": 0.9922057316481065,
+      "balanced_accuracy": 0.992355534911173,
+      "mcc": 0.9843791245860418,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2419,
+          25
+        ],
+        [
+          11,
+          2163
+        ]
+      ],
+      "false_positive_rate": 0.010229132569558102,
+      "false_negative_rate": 0.005059797608095676,
+      "binary_confusion_matrix": [
+        [
+          2419,
+          25
+        ],
+        [
+          11,
+          2163
+        ]
+      ],
+      "roc_auc": 0.9996631067654185,
+      "pr_auc": 0.9996249873748018,
+      "mean_inference_ms_per_message": 6.181463000029908,
+      "validated_quarantine_threshold": 0.8168542408384617,
+      "quarantine_candidate_count": 2149,
+      "quarantine_false_positive_rate": 0.004091653027823241,
+      "quarantine_harmful_recall": 0.983900643974241,
+      "quarantine_precision": 0.9953466728711028
+    },
+    "selected": true
+  },
+  {
+    "dataset": "email",
+    "model": "SGD_log_loss",
+    "status": "trained",
+    "train_count": 21054,
+    "validation_count": 4429,
+    "test_count": 4618,
+    "fit_seconds": 1.7488654000044335,
+    "validation": {
+      "accuracy": 0.9875818469180402,
+      "precision_macro": 0.9875807757325128,
+      "recall_macro": 0.9876267143709004,
+      "macro_f1": 0.987581540508893,
+      "weighted_f1": 0.9875821393994989,
+      "balanced_accuracy": 0.9876267143709004,
+      "mcc": 0.9752074890214084,
+      "labels": [
+        "legitimate",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          2198,
+          38
+        ],
+        [
+          17,
+          2176
+        ]
+      ],
+      "false_positive_rate": 0.01699463327370304,
+      "false_negative_rate": 0.007751937984496124,
+      "binary_confusion_matrix": [
+        [
+          2198,
+          38
+        ],
+        [
+          17,
+          2176
+        ]
+      ],
+      "roc_auc": 0.9990358002001816,
+      "pr_auc": 0.9988245964379986
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "url",
+    "model": "MultinomialNB",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 35304,
+    "test_count": 35298,
+    "fit_seconds": 1.1351918000000296,
+    "validation": {
+      "accuracy": 0.99243711760707,
+      "precision_macro": 0.9928893486329889,
+      "recall_macro": 0.9916549794526588,
+      "macro_f1": 0.9922551816777231,
+      "weighted_f1": 0.992432376715176,
+      "balanced_accuracy": 0.9916549794526588,
+      "mcc": 0.9845435542922142,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20224,
+          63
+        ],
+        [
+          204,
+          14813
+        ]
+      ],
+      "false_positive_rate": 0.0031054369793463796,
+      "false_negative_rate": 0.013584604115335953,
+      "binary_confusion_matrix": [
+        [
+          20224,
+          63
+        ],
+        [
+          204,
+          14813
+        ]
+      ],
+      "roc_auc": 0.9988533460077297,
+      "pr_auc": 0.9989505913483606
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "url",
+    "model": "ComplementNB",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 35304,
+    "test_count": 35298,
+    "fit_seconds": 1.007056399997964,
+    "validation": {
+      "accuracy": 0.9924654430092907,
+      "precision_macro": 0.9928118826201133,
+      "recall_macro": 0.9917834170549596,
+      "macro_f1": 0.992285762762295,
+      "weighted_f1": 0.9924615079185065,
+      "balanced_accuracy": 0.9917834170549596,
+      "mcc": 0.9845947625296553,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20213,
+          74
+        ],
+        [
+          192,
+          14825
+        ]
+      ],
+      "false_positive_rate": 0.0036476561344703506,
+      "false_negative_rate": 0.01278550975561031,
+      "binary_confusion_matrix": [
+        [
+          20213,
+          74
+        ],
+        [
+          192,
+          14825
+        ]
+      ],
+      "roc_auc": 0.9988533460077298,
+      "pr_auc": 0.9989505913483606
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "url",
+    "model": "LogisticRegression",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 35304,
+    "test_count": 35298,
+    "fit_seconds": 1.8209107000002405,
+    "validation": {
+      "accuracy": 0.9962893723090868,
+      "precision_macro": 0.9967920462337154,
+      "recall_macro": 0.9956382766198308,
+      "macro_f1": 0.9962004453962214,
+      "weighted_f1": 0.9962872154074787,
+      "balanced_accuracy": 0.9956382766198308,
+      "mcc": 0.9924296521844115,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20287,
+          0
+        ],
+        [
+          131,
+          14886
+        ]
+      ],
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.008723446760338283,
+      "binary_confusion_matrix": [
+        [
+          20287,
+          0
+        ],
+        [
+          131,
+          14886
+        ]
+      ],
+      "roc_auc": 0.9987555977332262,
+      "pr_auc": 0.9988979454421175
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "url",
+    "model": "LinearSVC",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 35304,
+    "test_count": 35298,
+    "fit_seconds": 2.290871299999708,
+    "validation": {
+      "accuracy": 0.9967992295490596,
+      "precision_macro": 0.9972025247493592,
+      "recall_macro": 0.996263545208892,
+      "macro_f1": 0.9967232179623449,
+      "weighted_f1": 0.9967977169509978,
+      "balanced_accuracy": 0.996263545208892,
+      "mcc": 0.993465626217493,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20284,
+          3
+        ],
+        [
+          110,
+          14907
+        ]
+      ],
+      "false_positive_rate": 0.00014787795139744664,
+      "false_negative_rate": 0.007325031630818405,
+      "binary_confusion_matrix": [
+        [
+          20284,
+          3
+        ],
+        [
+          110,
+          14907
+        ]
+      ],
+      "roc_auc": 0.998993365758074,
+      "pr_auc": 0.9991722613590198
+    },
+    "test": {
+      "accuracy": 0.9972236387330727,
+      "precision_macro": 0.9975225952731656,
+      "recall_macro": 0.996815378853732,
+      "macro_f1": 0.9971629650314193,
+      "weighted_f1": 0.9972226514043361,
+      "balanced_accuracy": 0.996815378853732,
+      "mcc": 0.9943377226253255,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20181,
+          7
+        ],
+        [
+          91,
+          15019
+        ]
+      ],
+      "false_positive_rate": 0.00034674063800277393,
+      "false_negative_rate": 0.006022501654533422,
+      "binary_confusion_matrix": [
+        [
+          20181,
+          7
+        ],
+        [
+          91,
+          15019
+        ]
+      ],
+      "roc_auc": 0.998885506024967,
+      "pr_auc": 0.9991200633305147,
+      "validated_quarantine_threshold": 0.11105360785759777,
+      "quarantine_candidate_count": 15137,
+      "quarantine_false_positive_rate": 0.004309490786605905,
+      "quarantine_harmful_recall": 0.9960291197882197,
+      "quarantine_precision": 0.9942524938891458,
+      "mean_inference_ms_per_message": 1.8316699999559205
+    },
+    "selected": true
+  },
+  {
+    "dataset": "url",
+    "model": "SGD_log_loss",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 35304,
+    "test_count": 35298,
+    "fit_seconds": 1.1683999999950174,
+    "validation": {
+      "accuracy": 0.9962893723090868,
+      "precision_macro": 0.9967920462337154,
+      "recall_macro": 0.9956382766198308,
+      "macro_f1": 0.9962004453962214,
+      "weighted_f1": 0.9962872154074787,
+      "balanced_accuracy": 0.9956382766198308,
+      "mcc": 0.9924296521844115,
+      "labels": [
+        "legitimate",
+        "phishing"
+      ],
+      "confusion_matrix": [
+        [
+          20287,
+          0
+        ],
+        [
+          131,
+          14886
+        ]
+      ],
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.008723446760338283,
+      "binary_confusion_matrix": [
+        [
+          20287,
+          0
+        ],
+        [
+          131,
+          14886
+        ]
+      ],
+      "roc_auc": 0.9987910843713154,
+      "pr_auc": 0.9989269379385137
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "sms",
+    "model": "MultinomialNB",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 21181,
+    "test_count": 21166,
+    "fit_seconds": 0.3829840999969747,
+    "validation": {
+      "accuracy": 0.7623341674141919,
+      "precision_macro": 0.7315848460349846,
+      "recall_macro": 0.8215916840498781,
+      "macro_f1": 0.7633797025373169,
+      "weighted_f1": 0.7630700103991804,
+      "balanced_accuracy": 0.8215916840498781,
+      "mcc": 0.5535803472437353,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          8152,
+          1,
+          3508
+        ],
+        [
+          1,
+          260,
+          19
+        ],
+        [
+          1367,
+          138,
+          7735
+        ]
+      ],
+      "false_positive_rate": 0.3009175885430066,
+      "false_negative_rate": 0.14369747899159663,
+      "binary_confusion_matrix": [
+        [
+          8152,
+          3509
+        ],
+        [
+          1368,
+          8152
+        ]
+      ]
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "sms",
+    "model": "ComplementNB",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 21181,
+    "test_count": 21166,
+    "fit_seconds": 0.45526250000693835,
+    "validation": {
+      "accuracy": 0.7545441669420707,
+      "precision_macro": 0.7110933429998463,
+      "recall_macro": 0.816626962780809,
+      "macro_f1": 0.7448669357587385,
+      "weighted_f1": 0.7548341082174052,
+      "balanced_accuracy": 0.816626962780809,
+      "mcc": 0.5448314554318343,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          7866,
+          58,
+          3737
+        ],
+        [
+          1,
+          259,
+          20
+        ],
+        [
+          1265,
+          118,
+          7857
+        ]
+      ],
+      "false_positive_rate": 0.3254437869822485,
+      "false_negative_rate": 0.13298319327731092,
+      "binary_confusion_matrix": [
+        [
+          7866,
+          3795
+        ],
+        [
+          1266,
+          8254
+        ]
+      ]
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "sms",
+    "model": "LogisticRegression",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 21181,
+    "test_count": 21166,
+    "fit_seconds": 6.202225500004715,
+    "validation": {
+      "accuracy": 0.8136065341579718,
+      "precision_macro": 0.8083693690688311,
+      "recall_macro": 0.8685976787983477,
+      "macro_f1": 0.835248285678773,
+      "weighted_f1": 0.8134393452699414,
+      "balanced_accuracy": 0.8685976787983477,
+      "mcc": 0.6328566215604617,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          9727,
+          1,
+          1933
+        ],
+        [
+          1,
+          277,
+          2
+        ],
+        [
+          1944,
+          67,
+          7229
+        ]
+      ],
+      "false_positive_rate": 0.16585198524997857,
+      "false_negative_rate": 0.20430672268907563,
+      "binary_confusion_matrix": [
+        [
+          9727,
+          1934
+        ],
+        [
+          1945,
+          7575
+        ]
+      ]
+    },
+    "test": null,
+    "selected": false
+  },
+  {
+    "dataset": "sms",
+    "model": "LinearSVC",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 21181,
+    "test_count": 21166,
+    "fit_seconds": 8.277603599999566,
+    "validation": {
+      "accuracy": 0.8167225343468203,
+      "precision_macro": 0.8503593427036159,
+      "recall_macro": 0.8477577606340149,
+      "macro_f1": 0.8485456788037952,
+      "weighted_f1": 0.8158793930167358,
+      "balanced_accuracy": 0.8477577606340149,
+      "mcc": 0.6368099999273147,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          10053,
+          0,
+          1608
+        ],
+        [
+          2,
+          259,
+          19
+        ],
+        [
+          2231,
+          22,
+          6987
+        ]
+      ],
+      "false_positive_rate": 0.13789554926678674,
+      "false_negative_rate": 0.23455882352941176,
+      "binary_confusion_matrix": [
+        [
+          10053,
+          1608
+        ],
+        [
+          2233,
+          7287
+        ]
+      ]
+    },
+    "test": {
+      "accuracy": 0.8121515638287821,
+      "precision_macro": 0.8381357587347775,
+      "recall_macro": 0.8370328743581602,
+      "macro_f1": 0.8372075283386021,
+      "weighted_f1": 0.8114046289689159,
+      "balanced_accuracy": 0.8370328743581602,
+      "mcc": 0.6278541326755936,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          9994,
+          0,
+          1693
+        ],
+        [
+          4,
+          265,
+          25
+        ],
+        [
+          2223,
+          31,
+          6931
+        ]
+      ],
+      "false_positive_rate": 0.14486181227004363,
+      "false_negative_rate": 0.2349403945563878,
+      "binary_confusion_matrix": [
+        [
+          9994,
+          1693
+        ],
+        [
+          2227,
+          7252
+        ]
+      ],
+      "validated_quarantine_threshold": 0.9013546878459547,
+      "quarantine_candidate_count": 2808,
+      "quarantine_false_positive_rate": 0.006502951997946436,
+      "quarantine_harmful_recall": 0.28821605654604915,
+      "quarantine_precision": 0.9729344729344729,
+      "mean_inference_ms_per_message": 2.2659244999522343
+    },
+    "selected": true
+  },
+  {
+    "dataset": "sms",
+    "model": "SGD_log_loss",
+    "status": "trained",
+    "train_count": 50000,
+    "validation_count": 21181,
+    "test_count": 21166,
+    "fit_seconds": 1.542270699996152,
+    "validation": {
+      "accuracy": 0.8136537462820452,
+      "precision_macro": 0.8161603480148689,
+      "recall_macro": 0.8625406737446871,
+      "macro_f1": 0.8370068578134476,
+      "weighted_f1": 0.8129832679238399,
+      "balanced_accuracy": 0.8625406737446871,
+      "mcc": 0.6317034992936401,
+      "labels": [
+        "legitimate",
+        "phishing",
+        "spam"
+      ],
+      "confusion_matrix": [
+        [
+          9924,
+          0,
+          1737
+        ],
+        [
+          2,
+          273,
+          5
+        ],
+        [
+          2145,
+          58,
+          7037
+        ]
+      ],
+      "false_positive_rate": 0.1489580653460252,
+      "false_negative_rate": 0.22552521008403362,
+      "binary_confusion_matrix": [
+        [
+          9924,
+          1737
+        ],
+        [
+          2147,
+          7373
+        ]
+      ]
+    },
+    "test": null,
+    "selected": false
+  }
+]

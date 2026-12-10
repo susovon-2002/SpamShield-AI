@@ -1,0 +1,330 @@
+[
+  {
+    "path": "C:\\Users\\PC\\Downloads\\nlp_cleaned_data.csv",
+    "status": "unrecognized schema",
+    "type": null,
+    "columns": [
+      "version https://git-lfs.github.com/spec/v1"
+    ],
+    "selected_columns": {
+      "label": null,
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": null
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\Downloads\\nlp_cleaned_data_smish.csv",
+    "status": "unrecognized schema",
+    "type": null,
+    "columns": [
+      "version https://git-lfs.github.com/spec/v1"
+    ],
+    "selected_columns": {
+      "label": null,
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": null
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\Downloads\\phishing_campaigns.csv",
+    "status": "unrecognized schema",
+    "type": null,
+    "columns": [
+      "campaignID",
+      "objectID",
+      "number of messages",
+      "start timestamp",
+      "stop timestamp",
+      "message",
+      "urls"
+    ],
+    "selected_columns": {
+      "label": null,
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "message"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\Downloads\\phishing_messages.csv",
+    "status": "unrecognized schema",
+    "type": null,
+    "columns": [
+      "messageID",
+      "objectID",
+      "destination number",
+      "message",
+      "time",
+      "error in time"
+    ],
+    "selected_columns": {
+      "label": null,
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "message"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\Downloads\\sms_scam_detection_dataset_merged_with_lang.csv",
+    "status": "recognized",
+    "type": "sms",
+    "columns": [
+      "label",
+      "text",
+      "URL",
+      "EMAIL",
+      "PHONE",
+      "lang",
+      "Unnamed: 6",
+      "Unnamed: 7",
+      "Unnamed: 8",
+      "Unnamed: 9",
+      "Unnamed: 10"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": "URL",
+      "subject": null,
+      "sender": "PHONE",
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\A Balanced Dataset for Spam and Smishing Detection\\A Balanced Dataset for Spam and Smishing Detection\\Dataset_10191.csv",
+    "status": "recognized",
+    "type": "sms",
+    "columns": [
+      "LABEL",
+      "TEXT",
+      "URL",
+      "EMAIL",
+      "PHONE"
+    ],
+    "selected_columns": {
+      "label": "LABEL",
+      "url": "URL",
+      "subject": null,
+      "sender": "PHONE",
+      "text": "TEXT"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive\\spam.csv",
+    "status": "recognized",
+    "type": "sms",
+    "columns": [
+      "v1",
+      "v2",
+      "Unnamed: 2",
+      "Unnamed: 3",
+      "Unnamed: 4"
+    ],
+    "selected_columns": {
+      "label": "v1",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "v2"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\combined_enron.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron1.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron2.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron3.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron4.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron5.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (1)\\dataset\\enron6.csv",
+    "status": "recognized",
+    "type": "email",
+    "columns": [
+      "label",
+      "label_num",
+      "text"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": null,
+      "subject": null,
+      "sender": null,
+      "text": "text"
+    }
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\archive (2)\\df.csv",
+    "status": "skipped: source exceeds 100 MiB in low-memory profile",
+    "size_bytes": 630619610
+  },
+  {
+    "path": "C:\\Users\\PC\\OneDrive\\Desktop\\spam\\datasets\\extracted\\phiusiil+phishing+url+dataset\\PhiUSIIL_Phishing_URL_Dataset.csv",
+    "status": "recognized",
+    "type": "url",
+    "columns": [
+      "FILENAME",
+      "URL",
+      "URLLength",
+      "Domain",
+      "DomainLength",
+      "IsDomainIP",
+      "TLD",
+      "URLSimilarityIndex",
+      "CharContinuationRate",
+      "TLDLegitimateProb",
+      "URLCharProb",
+      "TLDLength",
+      "NoOfSubDomain",
+      "HasObfuscation",
+      "NoOfObfuscatedChar",
+      "ObfuscationRatio",
+      "NoOfLettersInURL",
+      "LetterRatioInURL",
+      "NoOfDegitsInURL",
+      "DegitRatioInURL",
+      "NoOfEqualsInURL",
+      "NoOfQMarkInURL",
+      "NoOfAmpersandInURL",
+      "NoOfOtherSpecialCharsInURL",
+      "SpacialCharRatioInURL",
+      "IsHTTPS",
+      "LineOfCode",
+      "LargestLineLength",
+      "HasTitle",
+      "Title",
+      "DomainTitleMatchScore",
+      "URLTitleMatchScore",
+      "HasFavicon",
+      "Robots",
+      "IsResponsive",
+      "NoOfURLRedirect",
+      "NoOfSelfRedirect",
+      "HasDescription",
+      "NoOfPopup",
+      "NoOfiFrame",
+      "HasExternalFormSubmit",
+      "HasSocialNet",
+      "HasSubmitButton",
+      "HasHiddenFields",
+      "HasPasswordField",
+      "Bank",
+      "Pay",
+      "Crypto",
+      "HasCopyrightInfo",
+      "NoOfImage",
+      "NoOfCSS",
+      "NoOfJS",
+      "NoOfSelfRef",
+      "NoOfEmptyRef",
+      "NoOfExternalRef",
+      "label"
+    ],
+    "selected_columns": {
+      "label": "label",
+      "url": "URL",
+      "subject": null,
+      "sender": null,
+      "text": null
+    }
+  }
+]

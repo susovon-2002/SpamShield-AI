@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "spamshield-ai"
+version = "0.1.0"
+description = "Local-first spam, smishing, phishing, and URL classification"
+requires-python = ">=3.11"
+dependencies = ["pandas>=2.2", "numpy>=2.0", "pyarrow>=17", "scikit-learn>=1.5", "joblib>=1.4"]
+
+[project.optional-dependencies]
+research = ["torch>=2.6"]
+mobile-export = ["torch>=2.6", "onnx>=1.23", "onnxruntime>=1.20"]
+
+[project.scripts]
+spamshield = "spamshield.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["spamshield*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
